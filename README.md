@@ -13,10 +13,10 @@
 - [x] Note: 我的美赛笔记（写作绘图、团队协作）
 - [x] Word: 美赛论文的原始模版
 
-<div class="second">
+<!-- <div class="second">
 <img src = "Figure/prize/CUMCM-2022.png" width = 38.5%>
 <img src = "Figure/prize/IMCM-2023.png" width = 36.0%>
-</div>
+</div> -->
 
 ## 团队成员
 
