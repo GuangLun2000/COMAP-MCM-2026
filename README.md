@@ -9,7 +9,6 @@
 ## 本仓库包括
 
 - [x] PDF: 我们的美赛论文
-- [x] Code: 模型的代码（Matlab, Python）
 - [x] Figure: 图片制作的PPT模版
 - [x] Note: 我的美赛笔记（写作绘图、团队协作）
 - [x] Word: 美赛论文的原始模版
